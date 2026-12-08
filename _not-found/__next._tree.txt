@@ -1,4 +1,4 @@
-:HL["/misis-grades/_next/static/chunks/3bidg9piwo107.css","style"]
+:HL["/misis-grades/_next/static/chunks/443ym8n0pz9rc.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"vylHrzeRz-M1JHNElsyRm","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"5yQKyUN4VI_1byj4cGoLq","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
